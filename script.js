@@ -63,7 +63,8 @@
   }
 
   function resetState() {
-    snake = [{ x: 10, y: 10 }, { x: 9, y: 10 }, { x: 8, y: 10 }];
+    const initialLength = Math.floor(Math.random() * 7) + 3;
+    snake = Array.from({ length: initialLength }, (_, index) => ({ x: 10 - index, y: 10 }));
     direction = directions.right;
     queuedDirection = directions.right;
     score = 0;
