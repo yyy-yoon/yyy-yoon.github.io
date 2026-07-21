@@ -224,6 +224,7 @@
   }
 
   document.addEventListener("keydown", (event) => {
+    if (event.target.closest?.("#tetris-game") || document.activeElement?.closest?.("#tetris-game")) return;
     const keyMap = { ArrowUp: "up", ARROWUP: "up", ARROW_UP: "up", w: "up", W: "up", ArrowDown: "down", ARROWDOWN: "down", ARROW_DOWN: "down", s: "down", S: "down", ArrowLeft: "left", ARROWLEFT: "left", ARROW_LEFT: "left", a: "left", A: "left", ArrowRight: "right", ARROWRIGHT: "right", ARROW_RIGHT: "right", d: "right", D: "right" };
     const next = keyMap[event.key];
     if (!next) return;

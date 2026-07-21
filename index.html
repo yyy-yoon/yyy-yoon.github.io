@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="윤여록의 Backend Engineer 프로필과 프로젝트 포트폴리오">
+  <link rel="icon" href="data:,">
   <title>윤여록 | Backend Engineer</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js?v=20260721-1" defer></script>
+  <script src="tetris.js?v=20260721-1" defer></script>
 </head>
 <body>
   <div class="site-shell">
@@ -92,10 +94,25 @@
               <p class="game-rule">수집 오브젝트는 5초마다 새 좌표로 재생성됩니다. 일시정지하면 타이머도 멈춥니다.</p>
             </div>
           </div>
+          <div id="tetris-game" class="tetris-layout">
+            <div class="tetris-heading">
+              <p class="project-type">GAME 02 / KEYBOARD ONLY</p>
+              <h3>Tetris Protocol</h3>
+              <p>고전 규칙 그대로 블록을 쌓고, 완성된 줄을 지웁니다.</p>
+            </div>
+            <div class="tetris-stage">
+              <div class="tetris-board-wrap"><canvas id="tetris-canvas" width="300" height="600" tabindex="0" aria-label="테트리스 게임 보드"></canvas><div class="game-overlay" id="tetris-overlay">시작 버튼을 눌러 블록을 배치하세요.</div></div>
+              <div class="tetris-panel">
+                <div class="game-actions"><button class="button button-primary" id="tetris-start-button" type="button">Start</button><button class="button button-secondary" id="tetris-pause-button" type="button" disabled>Pause</button><button class="button button-secondary" id="tetris-restart-button" type="button">Restart</button></div>
+                <p class="game-help">Arrow keys only / Up rotate / Down drop</p>
+                <p class="game-rule">완성된 가로줄은 사라지고, 블록이 위까지 닿으면 게임오버입니다.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><p class="section-index">05 / CONTACT</p><h2 id="contact-title">Let’s connect.</h2></div><div class="contact-links"><a href="tel:010-1234-1234">010-1234-1234</a><a href="https://www.linkedin.com/in/yeorok-yoon-55182b115/" rel="noreferrer">LinkedIn / Resume ↗</a></div></section>
+      <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><p class="section-index">05 / CONTACT</p><h2 id="contact-title">Let’s connect.</h2></div><div class="contact-links"><a href="tel:010-1234-1234">010-1234-1234</a></div></section>
     </main>
     <footer class="site-footer">
       <div class="footer-signal" aria-hidden="true"><span></span><span></span><span></span></div>
